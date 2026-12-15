@@ -1,5 +1,9 @@
 # Talent Bridge
 
+Job matching that shows its work: a seven-part CV-to-job score over 785,741 scraped postings, with every sub-score, matched and missing skill and written reason in the response. Two stages of ceilings cap title-only matches at 62, so a job title can't outrank someone who can do the work. FastAPI (65 routes), PyTorch and MiniLM, a 14-table SQL Server star schema built by 6 SSIS packages, and a Vue 3 dashboard.
+
+Built as a team project, with Yassine Sboui as lead developer. Case study and demo film: <https://yassinesboui.vercel.app/work/talent-bridge>
+
 Talent Bridge is a modular data, BI, NLP, ML, document-AI, and role-based recruitment platform for IT job market analysis and CV-to-job recommendation.
 
 ## Architecture
